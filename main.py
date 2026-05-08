@@ -7,7 +7,7 @@ def speak(text):
     engine.say(text)
     engine.runAndWait()
 
-time_start=int(input("How long do you want to set the time for ? "))
+time_start=int(input("How long do you want to set the time for (in seconds) ? "))
 speak("The time is set for " + str(time_start) + " seconds.")
 
 
